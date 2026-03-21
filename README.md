@@ -1,5 +1,5 @@
 # 💫 About Me:
-A full-stack developer in making. Passionate about development and technologies around. Learning new Tools and Frameworks, as well as building project.
+A full-stack developer. Passionate about development and technologies around. Learning new Tools and Frameworks, as well as building project.
 
 
 ## 🌐 Socials:
